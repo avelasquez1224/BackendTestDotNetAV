@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "tPqydZ1sIiSIHP9XCFJKRBwqKjBxMwn94tiQlJnZrCM=",
+  "Source": "BackendTestDotNetAV.Api",
+  "BasePath": "_content/BackendTestDotNetAV.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
