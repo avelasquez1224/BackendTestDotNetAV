@@ -1,0 +1,74 @@
+# Compilación de Visual Studio / .NET
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# Archivos de usuario y configuración local
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Archivos de dependencias
+packages/
+node_modules/
+
+# Docker
+**/Dockerfile.*
+**/Dockerfile
+docker-compose.override.yml
+.env
+.docker/
+*.pid
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Configuración de sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archivos de publicación
+publish/
+*.publish.xml
+
+# Cobertura y pruebas
+TestResult*/
+*.coverage
+*.coveragexml
+*.testsettings
+*.trx
+
+# Archivos de Rider / JetBrains
+.idea/
+*.iml
+
+# Archivos de backup o merge
+*.orig
+*.rej
+
+# Archivos de migraciones temporales (opcional)
+Migrations/obj/
+
+# Archivos de entorno
+.env.*
+.env.local
+.env.development
+.env.production
+
+# Archivos de cache
+.cache/
